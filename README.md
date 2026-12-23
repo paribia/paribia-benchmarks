@@ -77,7 +77,7 @@ Quotation with attribution is permitted (see [DATA_USE.md](DATA_USE.md)). Please
 
 Example:
 
-> "The interquartile range of operating margins on sales for wholesale of electronic components, industrial equipment and medical devices in the United States is 3.22%–9.09%, with a median of 5.52% (16 comparable companies). Source: Paribia, https://paribia.com/reports/report-us-electronic-industrial-medical-wholesale-en.html"
+> "The interquartile range of operating margins on sales for wholesale of electronic components, industrial equipment and medical devices in the United States is 3.22%–9.09%, with a median of 5.52% (16 comparable companies). Source: Paribia, https://paribia.com/reports/report-us-electronic-industrial-medical-wholesale-en"
 
 ## Terms of use
 

@@ -1,55 +1,55 @@
 country,segment,function,pli,comparable_companies,q1_percent,median_percent,q3_percent,report_url
-United States,"Wholesale of Electronic Components, Industrial Equipment and Medical Devices",wholesale,Operating margin on sales,16,3.22,5.52,9.09,https://paribia.com/reports/report-us-electronic-industrial-medical-wholesale-en.html
-United States,Food Distribution Wholesale,wholesale,Operating margin on sales,7,0.77,2.94,3.14,https://paribia.com/reports/report-us-food-distribution-wholesale-en.html
-United States,Automotive Parts Manufacturing,manufacturing,Operating margin on sales,12,1.64,3.24,8.33,https://paribia.com/reports/report-us-auto-parts-manufacturing-en.html
-United States,Electronic Equipment Manufacturing,manufacturing,Operating margin on sales,13,3.48,4.89,6.59,https://paribia.com/reports/report-us-electronic-equipment-manufacturing-en.html
-United States,Chemicals Manufacturing,manufacturing,Operating margin on sales,12,4.30,7.78,10.45,https://paribia.com/reports/report-us-chemicals-manufacturing-en.html
-United States,Industrial Machinery Manufacturing,manufacturing,Operating margin on sales,14,2.18,9.90,12.57,https://paribia.com/reports/report-us-industrial-machinery-manufacturing-en.html
-United States,Food Manufacturing,manufacturing,Operating margin on sales,5,3.30,7.10,11.89,https://paribia.com/reports/report-us-food-manufacturing-en.html
-United States,IT Services,services,Mark-up on total costs,9,4.42,8.96,10.25,https://paribia.com/reports/report-us-it-services-en.html
-United States,Contract Development and Engineering Services,services,Mark-up on total costs,6,4.40,5.70,9.55,https://paribia.com/reports/report-us-contract-development-engineering-en.html
-United States,Logistics Services,services,Mark-up on total costs,27,2.60,5.27,10.62,https://paribia.com/reports/report-us-logistics-services-en.html
-United States,Fashion Products Retail,retail,Operating margin on sales,9,0.25,7.15,11.83,https://paribia.com/reports/report-us-fashion-products-retail-en.html
-Japan,Semiconductor and Electronic Components Wholesale,wholesale,Operating margin on sales,22,3.25,4.43,5.80,https://paribia.com/reports/report-semiconductor-electronic-components-wholesale-en.html
-Japan,Industrial Equipment and Factory Automation Wholesale,wholesale,Operating margin on sales,23,2.63,4.65,6.16,https://paribia.com/reports/report-industrial-fa-wholesale-en.html
-Japan,Food Wholesale,wholesale,Operating margin on sales,28,1.33,2.20,3.05,https://paribia.com/reports/report-food-wholesale-en.html
-Japan,Apparel and Fashion Accessories Wholesale,wholesale,Operating margin on sales,10,1.96,2.53,4.60,https://paribia.com/reports/report-apparel-fashion-accessories-wholesale-en.html
-Japan,Medical Devices and Pharmaceuticals Wholesale,wholesale,Operating margin on sales,14,1.22,1.43,2.95,https://paribia.com/reports/report-medical-pharmaceutical-wholesale-en.html
-Japan,Automotive Parts Manufacturing,manufacturing,Operating margin on sales,11,1.98,4.33,5.71,https://paribia.com/reports/report-auto-parts-manufacturing-en.html
-Japan,Electronic Equipment Manufacturing,manufacturing,Operating margin on sales,14,3.08,4.74,8.23,https://paribia.com/reports/report-electronic-equipment-manufacturing-en.html
-Japan,Chemicals Manufacturing,manufacturing,Operating margin on sales,20,4.65,7.82,11.15,https://paribia.com/reports/report-chemicals-manufacturing-en.html
-Japan,Industrial Machinery Manufacturing,manufacturing,Operating margin on sales,20,6.87,8.35,11.79,https://paribia.com/reports/report-industrial-machinery-manufacturing-en.html
-Japan,Food Manufacturing,manufacturing,Operating margin on sales,12,1.97,3.64,7.63,https://paribia.com/reports/report-food-manufacturing-en.html
-Japan,IT Services,services,Mark-up on total costs,10,4.29,6.73,10.95,https://paribia.com/reports/report-it-services-en.html
-Japan,Contract Development & Engineering,services,Mark-up on total costs,21,10.48,12.47,13.03,https://paribia.com/reports/report-contract-development-engineering-en.html
-Japan,Digital Marketing Support,services,Mark-up on total costs,15,0.52,6.17,10.38,https://paribia.com/reports/report-digital-marketing-support-en.html
-Japan,Logistics Services,services,Mark-up on total costs,55,3.54,5.74,7.28,https://paribia.com/reports/report-logistics-services-en.html
-Japan,Food Retail,retail,Operating margin on sales,22,2.57,2.99,4.29,https://paribia.com/reports/report-food-retail-en.html
-Japan,Fashion-Related Products Retail,retail,Operating margin on sales,9,1.70,6.12,7.05,https://paribia.com/reports/report-fashion-products-retail-en.html
-Japan,Furniture and Household Goods Retail,retail,Operating margin on sales,12,1.93,3.96,5.91,https://paribia.com/reports/report-furniture-living-goods-retail-en.html
-Japan,Drugstore and Cosmetics Retail,retail,Operating margin on sales,15,3.14,4.46,4.87,https://paribia.com/reports/report-drugstore-cosmetics-retail-en.html
-South Korea,Electronic Components & Industrial Machinery Wholesale,wholesale,Operating margin on sales,12,1.06,2.19,5.06,https://paribia.com/reports/report-kr-electronic-industrial-wholesale-en.html
-South Korea,Auto Parts Manufacturing,manufacturing,Operating margin on sales,9,3.59,5.45,6.44,https://paribia.com/reports/report-kr-auto-parts-manufacturing-en.html
-South Korea,Electronics Manufacturing,manufacturing,Operating margin on sales,6,3.03,4.60,9.51,https://paribia.com/reports/report-kr-electronics-manufacturing-en.html
-South Korea,Chemicals Manufacturing,manufacturing,Operating margin on sales,8,1.62,3.74,4.77,https://paribia.com/reports/report-kr-chemicals-manufacturing-en.html
-South Korea,Industrial Machinery Manufacturing,manufacturing,Operating margin on sales,9,2.28,5.60,7.71,https://paribia.com/reports/report-kr-industrial-machinery-manufacturing-en.html
-South Korea,Food Manufacturing,manufacturing,Operating margin on sales,9,1.81,2.58,3.07,https://paribia.com/reports/report-kr-food-manufacturing-en.html
-South Korea,IT Services,services,Mark-up on total costs,9,2.83,6.31,6.98,https://paribia.com/reports/report-kr-it-services-en.html
-South Korea,Contract Development & Engineering,services,Mark-up on total costs,4,4.69,6.32,9.52,https://paribia.com/reports/report-kr-contract-development-engineering-en.html
-South Korea,Logistics Services,services,Mark-up on total costs,13,2.19,3.91,4.45,https://paribia.com/reports/report-kr-logistics-services-en.html
-Taiwan,Electronic Components & Industrial Machinery Wholesale,wholesale,Operating margin on sales,19,1.61,2.33,3.19,https://paribia.com/reports/report-tw-electronic-industrial-wholesale-en.html
-Taiwan,Auto Parts Manufacturing,manufacturing,Operating margin on sales,9,1.29,3.75,8.30,https://paribia.com/reports/report-tw-auto-parts-manufacturing-en.html
-Taiwan,Electronics Manufacturing,manufacturing,Operating margin on sales,7,1.58,2.97,3.85,https://paribia.com/reports/report-tw-electronics-manufacturing-en.html
-Taiwan,Chemicals Manufacturing,manufacturing,Operating margin on sales,5,2.61,5.87,6.13,https://paribia.com/reports/report-tw-chemicals-manufacturing-en.html
-Taiwan,Food Manufacturing,manufacturing,Operating margin on sales,7,4.08,4.83,7.72,https://paribia.com/reports/report-tw-food-manufacturing-en.html
-Taiwan,IT Services,services,Mark-up on total costs,13,3.54,6.06,8.57,https://paribia.com/reports/report-tw-it-services-en.html
-Taiwan,Logistics Services,services,Mark-up on total costs,8,4.08,7.81,17.86,https://paribia.com/reports/report-tw-logistics-services-en.html
-Thailand,ICT and Industrial Equipment Wholesale,wholesale,Operating margin on sales,10,2.39,6.49,9.00,https://paribia.com/reports/report-th-electronic-industrial-wholesale-en.html
-Thailand,Automotive Parts Manufacturing,manufacturing,Operating margin on sales,10,6.73,10.35,16.46,https://paribia.com/reports/report-th-auto-parts-manufacturing-en.html
-Thailand,Electronics Manufacturing,manufacturing,Operating margin on sales,5,2.33,2.64,6.59,https://paribia.com/reports/report-th-electronics-manufacturing-en.html
-Thailand,Chemicals Manufacturing,manufacturing,Operating margin on sales,10,1.46,4.95,12.20,https://paribia.com/reports/report-th-chemicals-manufacturing-en.html
-Thailand,Industrial Machinery Manufacturing,manufacturing,Operating margin on sales,7,4.55,4.94,8.07,https://paribia.com/reports/report-th-industrial-machinery-manufacturing-en.html
-Thailand,Food Manufacturing,manufacturing,Operating margin on sales,10,6.06,8.22,9.96,https://paribia.com/reports/report-th-food-manufacturing-en.html
-Thailand,IT Services,services,Mark-up on total costs,10,5.58,7.94,10.73,https://paribia.com/reports/report-th-it-services-en.html
-Thailand,Contract Development and Engineering,services,Mark-up on total costs,8,5.46,9.25,11.06,https://paribia.com/reports/report-th-contract-development-engineering-en.html
-Thailand,Logistics Services,services,Mark-up on total costs,12,3.38,5.19,7.50,https://paribia.com/reports/report-th-logistics-en.html
+United States,"Wholesale of Electronic Components, Industrial Equipment and Medical Devices",wholesale,Operating margin on sales,16,3.22,5.52,9.09,https://paribia.com/reports/report-us-electronic-industrial-medical-wholesale-en
+United States,Food Distribution Wholesale,wholesale,Operating margin on sales,7,0.77,2.94,3.14,https://paribia.com/reports/report-us-food-distribution-wholesale-en
+United States,Automotive Parts Manufacturing,manufacturing,Operating margin on sales,12,1.64,3.24,8.33,https://paribia.com/reports/report-us-auto-parts-manufacturing-en
+United States,Electronic Equipment Manufacturing,manufacturing,Operating margin on sales,13,3.48,4.89,6.59,https://paribia.com/reports/report-us-electronic-equipment-manufacturing-en
+United States,Chemicals Manufacturing,manufacturing,Operating margin on sales,12,4.30,7.78,10.45,https://paribia.com/reports/report-us-chemicals-manufacturing-en
+United States,Industrial Machinery Manufacturing,manufacturing,Operating margin on sales,14,2.18,9.90,12.57,https://paribia.com/reports/report-us-industrial-machinery-manufacturing-en
+United States,Food Manufacturing,manufacturing,Operating margin on sales,5,3.30,7.10,11.89,https://paribia.com/reports/report-us-food-manufacturing-en
+United States,IT Services,services,Mark-up on total costs,9,4.42,8.96,10.25,https://paribia.com/reports/report-us-it-services-en
+United States,Contract Development and Engineering Services,services,Mark-up on total costs,6,4.40,5.70,9.55,https://paribia.com/reports/report-us-contract-development-engineering-en
+United States,Logistics Services,services,Mark-up on total costs,27,2.60,5.27,10.62,https://paribia.com/reports/report-us-logistics-services-en
+United States,Fashion Products Retail,retail,Operating margin on sales,9,0.25,7.15,11.83,https://paribia.com/reports/report-us-fashion-products-retail-en
+Japan,Semiconductor and Electronic Components Wholesale,wholesale,Operating margin on sales,22,3.25,4.43,5.80,https://paribia.com/reports/report-semiconductor-electronic-components-wholesale-en
+Japan,Industrial Equipment and Factory Automation Wholesale,wholesale,Operating margin on sales,23,2.63,4.65,6.16,https://paribia.com/reports/report-industrial-fa-wholesale-en
+Japan,Food Wholesale,wholesale,Operating margin on sales,28,1.33,2.20,3.05,https://paribia.com/reports/report-food-wholesale-en
+Japan,Apparel and Fashion Accessories Wholesale,wholesale,Operating margin on sales,10,1.96,2.53,4.60,https://paribia.com/reports/report-apparel-fashion-accessories-wholesale-en
+Japan,Medical Devices and Pharmaceuticals Wholesale,wholesale,Operating margin on sales,14,1.22,1.43,2.95,https://paribia.com/reports/report-medical-pharmaceutical-wholesale-en
+Japan,Automotive Parts Manufacturing,manufacturing,Operating margin on sales,11,1.98,4.33,5.71,https://paribia.com/reports/report-auto-parts-manufacturing-en
+Japan,Electronic Equipment Manufacturing,manufacturing,Operating margin on sales,14,3.08,4.74,8.23,https://paribia.com/reports/report-electronic-equipment-manufacturing-en
+Japan,Chemicals Manufacturing,manufacturing,Operating margin on sales,20,4.65,7.82,11.15,https://paribia.com/reports/report-chemicals-manufacturing-en
+Japan,Industrial Machinery Manufacturing,manufacturing,Operating margin on sales,20,6.87,8.35,11.79,https://paribia.com/reports/report-industrial-machinery-manufacturing-en
+Japan,Food Manufacturing,manufacturing,Operating margin on sales,12,1.97,3.64,7.63,https://paribia.com/reports/report-food-manufacturing-en
+Japan,IT Services,services,Mark-up on total costs,10,4.29,6.73,10.95,https://paribia.com/reports/report-it-services-en
+Japan,Contract Development & Engineering,services,Mark-up on total costs,21,10.48,12.47,13.03,https://paribia.com/reports/report-contract-development-engineering-en
+Japan,Digital Marketing Support,services,Mark-up on total costs,15,0.52,6.17,10.38,https://paribia.com/reports/report-digital-marketing-support-en
+Japan,Logistics Services,services,Mark-up on total costs,55,3.54,5.74,7.28,https://paribia.com/reports/report-logistics-services-en
+Japan,Food Retail,retail,Operating margin on sales,22,2.57,2.99,4.29,https://paribia.com/reports/report-food-retail-en
+Japan,Fashion-Related Products Retail,retail,Operating margin on sales,9,1.70,6.12,7.05,https://paribia.com/reports/report-fashion-products-retail-en
+Japan,Furniture and Household Goods Retail,retail,Operating margin on sales,12,1.93,3.96,5.91,https://paribia.com/reports/report-furniture-living-goods-retail-en
+Japan,Drugstore and Cosmetics Retail,retail,Operating margin on sales,15,3.14,4.46,4.87,https://paribia.com/reports/report-drugstore-cosmetics-retail-en
+South Korea,Electronic Components & Industrial Machinery Wholesale,wholesale,Operating margin on sales,12,1.06,2.19,5.06,https://paribia.com/reports/report-kr-electronic-industrial-wholesale-en
+South Korea,Auto Parts Manufacturing,manufacturing,Operating margin on sales,9,3.59,5.45,6.44,https://paribia.com/reports/report-kr-auto-parts-manufacturing-en
+South Korea,Electronics Manufacturing,manufacturing,Operating margin on sales,6,3.03,4.60,9.51,https://paribia.com/reports/report-kr-electronics-manufacturing-en
+South Korea,Chemicals Manufacturing,manufacturing,Operating margin on sales,8,1.62,3.74,4.77,https://paribia.com/reports/report-kr-chemicals-manufacturing-en
+South Korea,Industrial Machinery Manufacturing,manufacturing,Operating margin on sales,9,2.28,5.60,7.71,https://paribia.com/reports/report-kr-industrial-machinery-manufacturing-en
+South Korea,Food Manufacturing,manufacturing,Operating margin on sales,9,1.81,2.58,3.07,https://paribia.com/reports/report-kr-food-manufacturing-en
+South Korea,IT Services,services,Mark-up on total costs,9,2.83,6.31,6.98,https://paribia.com/reports/report-kr-it-services-en
+South Korea,Contract Development & Engineering,services,Mark-up on total costs,4,4.69,6.32,9.52,https://paribia.com/reports/report-kr-contract-development-engineering-en
+South Korea,Logistics Services,services,Mark-up on total costs,13,2.19,3.91,4.45,https://paribia.com/reports/report-kr-logistics-services-en
+Taiwan,Electronic Components & Industrial Machinery Wholesale,wholesale,Operating margin on sales,19,1.61,2.33,3.19,https://paribia.com/reports/report-tw-electronic-industrial-wholesale-en
+Taiwan,Auto Parts Manufacturing,manufacturing,Operating margin on sales,9,1.29,3.75,8.30,https://paribia.com/reports/report-tw-auto-parts-manufacturing-en
+Taiwan,Electronics Manufacturing,manufacturing,Operating margin on sales,7,1.58,2.97,3.85,https://paribia.com/reports/report-tw-electronics-manufacturing-en
+Taiwan,Chemicals Manufacturing,manufacturing,Operating margin on sales,5,2.61,5.87,6.13,https://paribia.com/reports/report-tw-chemicals-manufacturing-en
+Taiwan,Food Manufacturing,manufacturing,Operating margin on sales,7,4.08,4.83,7.72,https://paribia.com/reports/report-tw-food-manufacturing-en
+Taiwan,IT Services,services,Mark-up on total costs,13,3.54,6.06,8.57,https://paribia.com/reports/report-tw-it-services-en
+Taiwan,Logistics Services,services,Mark-up on total costs,8,4.08,7.81,17.86,https://paribia.com/reports/report-tw-logistics-services-en
+Thailand,ICT and Industrial Equipment Wholesale,wholesale,Operating margin on sales,10,2.39,6.49,9.00,https://paribia.com/reports/report-th-electronic-industrial-wholesale-en
+Thailand,Automotive Parts Manufacturing,manufacturing,Operating margin on sales,10,6.73,10.35,16.46,https://paribia.com/reports/report-th-auto-parts-manufacturing-en
+Thailand,Electronics Manufacturing,manufacturing,Operating margin on sales,5,2.33,2.64,6.59,https://paribia.com/reports/report-th-electronics-manufacturing-en
+Thailand,Chemicals Manufacturing,manufacturing,Operating margin on sales,10,1.46,4.95,12.20,https://paribia.com/reports/report-th-chemicals-manufacturing-en
+Thailand,Industrial Machinery Manufacturing,manufacturing,Operating margin on sales,7,4.55,4.94,8.07,https://paribia.com/reports/report-th-industrial-machinery-manufacturing-en
+Thailand,Food Manufacturing,manufacturing,Operating margin on sales,10,6.06,8.22,9.96,https://paribia.com/reports/report-th-food-manufacturing-en
+Thailand,IT Services,services,Mark-up on total costs,10,5.58,7.94,10.73,https://paribia.com/reports/report-th-it-services-en
+Thailand,Contract Development and Engineering,services,Mark-up on total costs,8,5.46,9.25,11.06,https://paribia.com/reports/report-th-contract-development-engineering-en
+Thailand,Logistics Services,services,Mark-up on total costs,12,3.38,5.19,7.50,https://paribia.com/reports/report-th-logistics-en
